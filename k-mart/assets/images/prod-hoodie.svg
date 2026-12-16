@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F1F5F9"/></radialGradient>
+    <linearGradient id="hood" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#1E293B"/></linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#0F172A" flood-opacity="0.17"/></filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="510" rx="150" ry="18" fill="#CBD5E1" opacity="0.5"/>
+  <g filter="url(#sh)">
+    <path d="M235 95 C235 65 365 65 365 95 L385 130 L455 155 L500 325 L446 340 L414 235 L414 480 L186 480 L186 235 L154 340 L100 325 L145 155 L215 130 Z" fill="url(#hood)"/>
+    <path d="M235 125 C265 162 335 162 365 125 C355 92 245 92 235 125 Z" fill="#0F172A"/>
+    <line x1="300" y1="152" x2="300" y2="480" stroke="#94A3B8" stroke-width="4" stroke-dasharray="6,4"/>
+    <path d="M225 360 L375 360 L390 440 L210 440 Z" fill="#0F172A" opacity="0.35"/>
+    <rect x="282" y="160" width="6" height="54" rx="3" fill="#FF6B00"/>
+    <rect x="312" y="160" width="6" height="54" rx="3" fill="#FF6B00"/>
+    <rect x="186" y="462" width="228" height="20" rx="6" fill="#0F172A"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#E2E8F0"/></radialGradient>
+    <linearGradient id="pb" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#0F172A"/></linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#0F172A" flood-opacity="0.2"/></filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="500" rx="150" ry="18" fill="#94A3B8" opacity="0.45"/>
+  <g filter="url(#sh)">
+    <rect x="180" y="105" width="220" height="370" rx="28" fill="url(#pb)"/>
+    <rect x="192" y="117" width="196" height="346" rx="20" fill="none" stroke="#475569" stroke-width="2"/>
+    <rect x="220" y="150" width="140" height="44" rx="10" fill="#020617"/>
+    <text x="290" y="179" font-family="Arial, sans-serif" font-weight="bold" font-size="22" fill="#38BDF8" text-anchor="middle">100%</text>
+    <circle cx="240" cy="230" r="5" fill="#22C55E"/>
+    <circle cx="260" cy="230" r="5" fill="#22C55E"/>
+    <circle cx="280" cy="230" r="5" fill="#22C55E"/>
+    <circle cx="300" cy="230" r="5" fill="#22C55E"/>
+    <rect x="235" y="340" width="110" height="10" rx="5" fill="#FF6B00"/>
+    <rect x="255" y="362" width="70" height="6" rx="3" fill="#94A3B8"/>
+    <!-- Braided USB-C Cable -->
+    <path d="M290 475 L290 510 C290 535 450 535 450 450 L450 280" fill="none" stroke="#1E293B" stroke-width="10" stroke-linecap="round"/>
+    <rect x="436" y="242" width="28" height="42" rx="6" fill="#0078D4"/>
+    <rect x="443" y="226" width="14" height="18" rx="3" fill="#CBD5E1"/>
+  </g>
+</svg>

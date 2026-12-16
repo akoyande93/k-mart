@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F1F5F9"/></radialGradient>
+    <linearGradient id="kraft1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D4A373"/><stop offset="100%" stop-color="#B07D4F"/></linearGradient>
+    <linearGradient id="kraft2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#C08C5D"/><stop offset="100%" stop-color="#9A683D"/></linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.16"/></filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="490" rx="190" ry="20" fill="#CBD5E1" opacity="0.55"/>
+  <g filter="url(#sh)">
+    <polygon points="120,250 300,175 480,250 300,325" fill="#E3B98E"/>
+    <polygon points="120,250 300,325 300,465 120,390" fill="url(#kraft1)"/>
+    <polygon points="480,250 300,325 300,465 480,390" fill="url(#kraft2)"/>
+    <polygon points="210,212 390,288 355,303 175,227" fill="#0078D4" opacity="0.85"/>
+    <polygon points="175,145 300,95 425,145 300,195" fill="#EAD0B3"/>
+    <polygon points="175,145 300,195 300,268 175,218" fill="url(#kraft1)"/>
+    <polygon points="425,145 300,195 300,268 425,218" fill="url(#kraft2)"/>
+    <rect x="255" y="136" width="90" height="20" rx="4" fill="#FF6B00" opacity="0.9" transform="rotate(-21 300 146)"/>
+    <rect x="155" y="340" width="76" height="44" rx="5" fill="#FFFFFF" opacity="0.92" transform="skewY(22)"/>
+    <rect x="165" y="352" width="54" height="6" rx="3" fill="#1E293B" transform="skewY(22)"/>
+    <rect x="165" y="364" width="38" height="5" rx="2.5" fill="#0078D4" transform="skewY(22)"/>
+  </g>
+</svg>

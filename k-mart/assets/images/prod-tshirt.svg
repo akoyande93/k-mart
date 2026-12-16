@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EDF2F7"/></radialGradient>
+    <linearGradient id="shirt" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0088E8"/><stop offset="60%" stop-color="#0078D4"/><stop offset="100%" stop-color="#00559B"/></linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="510" rx="145" ry="18" fill="#CBD5E1" opacity="0.55"/>
+  <g filter="url(#sh)">
+    <path d="M225 110 C250 135 350 135 375 110 L430 132 L505 215 L452 268 L412 228 L412 490 L188 490 L188 228 L148 268 L95 215 L170 132 Z" fill="url(#shirt)"/>
+    <path d="M225 110 C252 148 348 148 375 110 C355 102 332 98 300 98 C268 98 245 102 225 110 Z" fill="#004C8A"/>
+    <path d="M225 110 C250 138 350 138 375 110" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+    <path d="M188 228 L188 490 M412 228 L412 490" stroke="#004C8A" stroke-width="2" opacity="0.3"/>
+    <rect x="235" y="185" width="130" height="72" rx="10" fill="#FFFFFF" opacity="0.14"/>
+    <circle cx="268" cy="221" r="14" fill="#FF6B00"/>
+    <rect x="292" y="212" width="52" height="7" rx="3.5" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="292" y="226" width="36" height="5" rx="2.5" fill="#FFFFFF" opacity="0.65"/>
+  </g>
+</svg>
